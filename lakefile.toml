@@ -1,0 +1,6 @@
+name = "SIDEBSDMultiplicity"
+version = "0.1.0"
+defaultTargets = ["SIDEBSDMultiplicity"]
+
+[[lean_lib]]
+name = "SIDEBSDMultiplicity"

@@ -1,4 +1,6 @@
-# SIDE-bsd-multiplicity v0.1
+# SIDE-bsd-multiplicity v0.1.1
+
+> **⚠ SCAFFOLDING — placement skeleton over stipulated constants (claim-bearing status withdrawn 2026-07-17, work-order W-5).** This kernel records the **shape** of the multiplicity argument; it **derives none of its conclusions**. The conclusion-named `Bool := true` fields (`BSD_stage*_closed`, `framework_bounds_sha`, `same_spec_determines_both`, `sha_finite`, `multiplicity_equals_rank`) are **stipulated placement values**, and each dependent `by decide` theorem certifies the stipulation only. The derive fork (proving BSD) was ruled out; the mathematics lives in the manuscript leg, scoped at `BSD_VIA_FORMATION_TRANSFER v0.1.1`.
 
 Kernel verification of the SIDE multiplicity argument for the Birch–Swinnerton-Dyer conjecture, building on the Formation Transfer kernel.
 

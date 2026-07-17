@@ -4,6 +4,20 @@
 
   THE BSD MULTIPLICITY ARGUMENT
 
+  ⚠ SCAFFOLDING — PLACEMENT SKELETON OVER STIPULATED CONSTANTS.
+  Claim-bearing status WITHDRAWN 2026-07-17 (work-order W-5, PLACE-papers
+  OPEN_TRAILS). This kernel records the SHAPE of the multiplicity argument; it
+  DERIVES NONE OF ITS CONCLUSIONS. The conclusion-named `Bool := true` fields
+  (`BSD_stage*_closed`, `framework_bounds_sha`, the `BSD_SIDE_status`,
+  `BSD_multiplicity_argument`, and `BSD_status` fields — `sha_finite`,
+  `multiplicity_equals_rank`, `same_spec_determines_both`) are STIPULATED
+  PLACEMENT VALUES; each dependent `by decide` theorem certifies the stipulation
+  ONLY (kin to the retired hollow-Ostrowski instance and the Yang–Mills form-only
+  twin, VERIFICATION_LOOM). The DERIVE fork (proving BSD) was ruled out; the
+  mathematics lives in the manuscript leg, scoped at BSD_VIA_FORMATION_TRANSFER
+  v0.1.1. Genuinely structural content: the enumerations and their length/parity
+  arithmetic (`six_sha_frameworks`, `four_BSD_contributions`, the parity tests).
+
   Kernel verification of the SIDE multiplicity argument for the
   Birch–Swinnerton-Dyer conjecture, building on the Formation Transfer
   kernel:
@@ -148,7 +162,9 @@ def all_sha_frameworks : List ShaFinitenessFramework := [
 
 theorem six_sha_frameworks : all_sha_frameworks.length = 6 := by decide
 
-/-- Every framework bounds Ш.  This is the SIDE catalogue exhaustion. -/
+/-- STIPULATED PLACEMENT VALUE (not a derivation): the placement thesis "every
+    framework bounds Ш." `fun _ => true` bounds nothing — `all_sha_frameworks_bound`
+    certifies the stipulation only, not Ш-finiteness. -/
 def framework_bounds_sha : ShaFinitenessFramework → Bool := fun _ => true
 
 theorem all_sha_frameworks_bound :
@@ -315,6 +331,9 @@ structure BSDResultLayer where
   multiplicity_equals_rank : Bool         -- Multiplicity argument
 deriving DecidableEq, Repr
 
+/-- STIPULATED PLACEMENT VALUES (not derivations): the three-layer BSD placement
+    thesis. `BSD_three_layers` certifies the stipulation only — it proves none of
+    location, Ш-finiteness, or `ord = rank`. -/
 def BSD_status : BSDResultLayer := {
   location_zeros_on_Re_one := true,
   sha_finite := true,
